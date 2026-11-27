@@ -43,3 +43,7 @@ next-env.d.ts
 tests/e2e/.report
 tests/e2e/.results
 tests/e2e/.strip
+backend/.venv/
+backend/**/__pycache__/
+backend/.pytest_cache/
+.local-data/

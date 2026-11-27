@@ -1,3 +1,8 @@
+> **Fork local-first:** el nuevo reproductor con archivos locales, SQLite,
+> FastAPI, ChatGPT Token Sharing y Chatterbox Multilingual V3 está en `/studio`.
+> Consulta **[docs/LOCAL-FIRST.md](docs/LOCAL-FIRST.md)** para instalarlo y usarlo.
+> El resto de este README describe la aplicación MyRJ original.
+
 <p align="center">
   <img src="docs/mascot.svg" alt="MyRJ mascot" width="96">
 </p>

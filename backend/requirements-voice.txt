@@ -1,0 +1,4 @@
+-r requirements.txt
+chatterbox-tts==0.1.7
+torch==2.6.0+cpu
+torchaudio==2.6.0+cpu
